@@ -1,0 +1,8 @@
+!model.joblib
+.venv/
+__pycache__/
+smoke/
+new_run/
+predictions.csv
+SHAP_recomputed.csv
+*.pdf

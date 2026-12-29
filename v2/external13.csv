@@ -1,0 +1,14 @@
+record_id,compound,SMILES,Solvent,y_nm
+doc_1,文档分子1,CCCCC(CC)Cc1cc(-c2c3c(c(-c4cc(CC(CC)CCCC)c(-c5ccc(N(c6ccc(OC)cc6)c6ccc(OC)cc6)cc5)s4)c4nsnc24)N=S=N3)sc1-c1ccc(N(c2ccc(OC)cc2)c2ccc(OC)cc2)cc1,H2O,1120
+doc_2,文档分子2,CCCCC(CC)Cc1cc(-c2c3c(c(-c4cc(CC(CC)CCCC)c(-c5ccc(N(c6ccc(OC)cc6)c6ccc(-c7ccc(-c8ccc(N(c9ccc(OC)cc9)c9ccc(OC)cc9)cc8)c8nsnc78)cc6)cc5)s4)c4nsnc24)N=S=N3)sc1-c1ccc(N(c2ccc(OC)cc2)c2ccc(-c3ccc(-c4ccc(N(c5ccc(OC)cc5)c5ccc(OC)cc5)cc4)c4nsnc34)cc2)cc1,THF,1100
+doc_3,文档分子3,CCCCc1ccc(C2(c3ccc(CCCC)cc3)c3cc(-c4c5nsnc5c(-c5cc6c(s5)-c5sc7ccccc7c5C6(c5ccc(CCCC)cc5)c5ccc(CCCC)cc5)c5nc(-c6ccc(F)cc6)c(-c6ccc(F)cc6)nc45)sc3-c3sc4ccccc4c32)cc1,TOL,1026
+doc_4,文档分子4,CCCCCCc1cc(-c2ccc(N(c3ccccc3)c3ccccc3)cc2)sc1-c1c2c(c(-c3c4c(c(-c5sc(-c6ccc(N(c7ccccc7)c7ccccc7)cc6)cc5CCCCCC)c5nsnc35)N=S=N4)c3nsnc13)N=S=N2,H2O,970
+doc_5,文档分子5,CCCCCCc1cc(-c2cc3c4c(c2)C(C)(C)c2cccc5c2N4c2c(cccc2C3(C)C)C5(C)C)sc1-c1c2c(c(-c3sc(-c4cc5c6c(c4)C(C)(C)c4cccc7c4N6c4c(cccc4C5(C)C)C7(C)C)cc3CCCCCC)c3nsnc13)N=S=N2,TOL,1041
+doc_6,文档分子6,CCCCCCc1cc(-c2ccc(N3c4ccccc4Oc4ccccc43)cc2)sc1-c1c2c(c(-c3sc(-c4ccc(N5c6ccccc6Oc6ccccc65)cc4)cc3CCCCCC)c3nsnc13)N=S=N2,TOL,1047
+doc_7,文档分子7,O=C(O)CCc1ccc(N(c2ccc(CCC(=O)O)cc2)c2ccc(-c3c4c(c(-c5ccc(N(c6ccc(CCC(=O)O)cc6)c6ccc(CCC(=O)O)cc6)c6ccccc56)c5nsnc35)N=S=N4)c3ccccc23)cc1,DCM,1033
+doc_8,文档分子8,CCCCCCc1cc(-c2ccc(N(C)C)cc2)sc1-c1c2c(c(-c3sc(-c4ccc(N(C)C)cc4)cc3CCCCCC)c3nsnc13)N=S=N2,THF/H2O,1080
+doc_9,文档分子9,CCCCC(CC)Cc1cc(-c2cc3ccccc3s2)sc1-c1c2nsnc2c(-c2sc(-c3cc4ccccc4s3)cc2CC(CC)CCCC)c2nc3c4cccc5c6nc7c(-c8sc(-c9cc%10ccccc%10s9)cc8CC(CC)CCCC)c8nsnc8c(-c8sc(-c9cc%10ccccc%10s9)cc8CC(CC)CCCC)c7nc6c6cccc(c3nc12)c6c45,THF/H2O,965
+doc_10,文档分子10,CCCCC(CC)Cc1cc(-c2ccc(-c3ccc(N(c4ccccc4)c4ccccc4)cc3)s2)sc1-c1c2c(c(-c3sc(-c4ccc(-c5ccc(N(c6ccccc6)c6ccccc6)cc5)s4)cc3CC(CC)CCCC)c3nsnc13)N=S=N2,THF/H2O,1066
+own3_01,2TT-oC6BT,CCCCCCc1cc(-c2ccc(N(c3ccccc3)c3ccccc3)cc2)sc1-c1c2c(c(-c3sc(-c4ccc(N(c5ccccc5)c5ccccc5)cc4)cc3CCCCCC)c3nsnc13)N=S=N2,THF,1023
+own3_02,2TT-oC6ST,CCCCCCc1cc(-c2ccc(N(c3ccccc3)c3ccccc3)cc2)sc1-c1c2c(c(-c3sc(-c4ccc(N(c5ccccc5)c5ccccc5)cc4)cc3CCCCCC)c3nsnc13)N=[Se]=N2,THF,1098
+own3_03,2TT-oC6SS,CCCCCCc1cc(-c2ccc(N(c3ccccc3)c3ccccc3)cc2)sc1-c1c2c(c(-c3sc(-c4ccc(N(c5ccccc5)c5ccccc5)cc4)cc3CCCCCC)c3n[se]nc13)N=[Se]=N2,THF,1135

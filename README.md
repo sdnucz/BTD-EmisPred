@@ -1,5 +1,14 @@
 # BTD-EmisPred
 
+**[v2.0.0 · Revised paper code, data, pretrained GBR and instructions](v2/README.md)**
+
+For the revised model, change into `v2/` before running commands. The four standalone downloads are available under [Releases](https://github.com/sdnucz/BTD-EmisPred/releases). Ablations are separate from the main software distribution.
+
+## Legacy LightGBM workflow (v1.4.0)
+
+The instructions below apply to the earlier root-level implementation. For the archived release see [v1.4.0](https://github.com/sdnucz/BTD-EmisPred/releases/tag/v1.4.0).
+
+
 ## Purpose
 
 Predict fluorescence emission wavelengths of BTD-based molecules from SMILES

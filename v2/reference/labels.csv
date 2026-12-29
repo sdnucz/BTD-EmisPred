@@ -1,0 +1,11 @@
+feature,label,mean_abs_SHAP_nm
+phys__logp,Calculated log P,45.391850313769844
+Morgan_1747,Morgan_1747,24.350014274615972
+Z__Z_simple_plain,Donor deficit (simple core),15.971439832872104
+spec__24,π-graph gap (strong penalty),12.847745822458302
+spec__0,π-graph gap (no penalty),12.656095531036406
+bb__bb_donprox,BBT donor proximity,10.940725231487443
+rad__rad_thi_2,Thiophene/selenophene C (2),7.970019988424862
+path__effective,Weighted conjugation extent,7.285154730371635
+spec__13,π-graph HOMO proxy (mild),6.442135322416765
+graph__BBT,BBT-type core,5.763692871885933

@@ -1,0 +1,13 @@
+feature,local_rank,overall_rank,mean_abs_SHAP_nm,in_panel_c,development_rows_positive,distinct_structures_positive,kind,unfolded_ids,example_id,center_atom_index,radius,unfolded_id,structures_with_unfolded_id,rooted_fragment,example_SMILES,query_SMARTS,highlighted_atom_indices
+Morgan_1747,1,2,24.350014274615972,yes,202,176,Morgan,1.0,1233,6.0,1.0,3980805843.0,176.0,[c](-[c])(:[c]):[c],N#Cc1c(C#N)c(-c2cccs2)c2nsnc2c1-c1cccs1,,
+Morgan_114,3,43,1.3561819543197595,yes,75,53,Morgan,2.0,1109,27.0,2.0,113983602.0,27.0,[c](-[c](:[cH]):[s])(:[cH]:[cH]):[cH]:[c],c1ccc(Cn2c3ccccc3c3cc(-c4ccc(-c5ccc(-c6ccc(-c7ccc8c(c7)c7ccccc7n8Cc7ccccc7)s6)c6nsnc56)s4)ccc32)cc1,,
+Morgan_881,5,46,1.2573769689254397,yes,208,128,Morgan,3.0,458,1.0,0.0,848128881.0,126.0,[N],CN(C)c1cccc2nsnc12,,
+Morgan_102,6,47,1.172089469173925,yes,92,59,Morgan,3.0,718,13.0,2.0,910450790.0,42.0,[c](-[O]-[CH2])(:[cH]:[cH]):[cH]:[cH],CCCCCCCCCCCCOc1ccc(C#Cc2ccc(C#Cc3ccccc3)c3nsnc23)cc1,,
+Morgan_1838,7,52,1.1472769302689012,yes,58,53,Morgan,3.0,1140,13.0,2.0,789688110.0,42.0,[c](:[n]:[c])(:[c](-[c]):[c]):[c](:[c]):[n],CCCCCCOc1ccc(-c2nc3c(-c4ccc(-c5cccs5)s4)c4nsnc4c(-c4ccc(-c5cccs5)s4)c3nc2-c2ccc(OCCCCCC)cc2)cc1,,
+Morgan_960,9,65,0.9342853599810309,yes,186,119,Morgan,1.0,446,4.0,2.0,166544320.0,119.0,[cH](:[cH]:[c]):[c](-[N]):[cH],CN(C)c1ccc(-c2cccc3nsnc23)cc1,,
+Morgan_769,12,75,0.7681737649807002,yes,7,7,Morgan,2.0,1095,11.0,2.0,1849434881.0,6.0,[c](:[c](-[c]):[c])(:[c](:[c])-[N])-[N]=[Se],CCCCCCc1csc(-c2c3c(c(-c4cc(CCCCCC)cs4)c4nsnc24)N=[Se]=N3)c1,,
+Morgan_214,14,84,0.57616324939068,yes,13,13,Morgan,2.0,1223,48.0,2.0,3628775638.0,12.0,[c](:[n]:[se])(:[c](-[c]):[c]):[c](:[c]):[n],CC(C)(C)c1ccc(N(c2ccc(-c3c4ccccc4c(-c4ccc(N(c5ccc(C(C)(C)C)cc5)c5ccc(C(C)(C)C)cc5)cc4)c4n[se]nc34)cc2)c2ccc(C(C)(C)C)cc2)cc1,,
+Morgan_791,15,86,0.5691820507402351,yes,14,14,Morgan,2.0,1253,29.0,1.0,3393604375.0,13.0,[se](:[n]):[n],N#C/C(=C\c1ccc(-c2ccc(N(c3ccccc3)c3ccccc3)cc2)c2n[se]nc12)c1ccncc1,,
+Morgan_957,21,105,0.29606127764098084,yes,261,87,Morgan,1.0,81,11.0,2.0,3483718589.0,87.0,[c](:[n]:[s])(:[c](-[c]):[cH]):[c](:[c]):[n],Brc1ccc(-c2ccccn2)c2nsnc12,,
+Morgan_1603,23,110,0.23863319790313625,yes,49,44,Morgan,3.0,1148,7.0,2.0,3467822659.0,38.0,[cH](:[c](-[CH2]):[c]):[c](-[c]):[s],CCCCCCc1cc(-c2ccc(N(C)C)cc2)sc1-c1sc(-c2sc(-c3ccc(N(C)C)cc3)cc2CCCCCC)c2c1N=S=N2,,
+Morgan_2020,25,115,0.18336936777115612,yes,112,103,Morgan,2.0,1094,11.0,2.0,2088019940.0,97.0,[c](:[c](-[c]):[c])(:[c](:[c])-[N])-[N]=[S],CCCCCCc1csc(-c2c3c(c(-c4cc(CCCCCC)cs4)c4nsnc24)N=S=N3)c1,,
