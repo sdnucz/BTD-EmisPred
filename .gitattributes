@@ -1,1 +1,2 @@
-/data/data/nir2_emission_dataset.csv -text
+*.csv -text
+*.joblib binary
